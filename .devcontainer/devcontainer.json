@@ -4,7 +4,7 @@
 	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
 	//"image": "mcr.microsoft.com/devcontainers/universal:2",
 	"name": "HTML/CSS/JS Web Dev",
-	"image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+	"image": "mcr.microsoft.com/devcontainers/base:ubuntu"
 }
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	"features": {
